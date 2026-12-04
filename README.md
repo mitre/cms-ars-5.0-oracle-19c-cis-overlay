@@ -1,7 +1,6 @@
 # cms-ars-5.0-oracle-19c-cis-overlay
 
-InSpec profile overlay to validate the secure configuration of Oracle Database 19c against the Oracle Database 19c Benchmark version 1.0.0 [CIS](https://www.cisecurity.org/cis-benchmarks/)
- tailored for CMS ARS 5.0.
+InSpec profile with tests mapped to the [CIS Oracle Database 19c Benchmark v1.0.0](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 ## Getting Started  
 ### InSpec (CINC-auditor) setup
